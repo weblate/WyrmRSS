@@ -81,5 +81,20 @@
   "error.input.password_required": "Senha obrigatória.",
   "error.input.password_too_long": "A senha deve ter no máximo {{max}} caracteres.",
   "error.input.password_too_short": "A senha deve ter no mínimo {{min}} caracteres.",
-  "error.input.password_unchanged": "A nova senha deve ser diferente da atual."
+  "error.input.password_unchanged": "A nova senha deve ser diferente da atual.",
+  "error.input.rsshub_instance_not_set": "Nenhuma instância RSSHub configurada. Adicione uma em Configurações para usar feeds rsshub://.",
+  "error.input.rsshub_route_outside_instance": "A rota RSSHub deve permanecer dentro da instância RSSHub.",
+  "error.input.username_not_confirmed": "O nome de usuário não confere.",
+  "error.opml.invalid": "Arquivo OPML inválido.",
+  "error.request.demo_restricted": "Isso está desativado na demo.",
+  "error.request.refresh_cooldown_one": "Os feeds foram atualizados recentemente. Tente novamente em {{count}} minuto.",
+  "error.request.refresh_cooldown_other": "Os feeds foram atualizados recentemente. Tente novamente em {{count}} minutos.",
+  "error.request.refresh_cooldown_many": "Os feeds foram atualizados recentemente. Tente novamente em {{count}} minutos.",
+  "error.server_unreachable": "Não foi possível conectar ao servidor. Tente novamente.",
+  "error.webhook.invalid_template": "Template inválido: {{detail}}",
+  "feed.display_mode.feed_only.description": "Visível apenas no próprio feed.",
+  "feed.display_mode.feed_only.label": "Apenas no feed",
+  "feed.display_mode.radar.description": "Visível apenas no próprio feed e na seção Radar. Sem contagem de não lidos.",
+  "feed.display_mode.radar.label": "Radar",
+  "feed.display_mode.river.description": "Aparece na página inicial."
 }
